@@ -1,9 +1,9 @@
 {
-  "build": 3,
+  "build": 4,
   "version": "0.3.1",
-  "file": "https://github.com/hoyombo/boutique-pos-releases/releases/download/build-3/boutique-3.apk",
-  "sha256": "3375e7959b4858c4168bf6fce04b32ceb3089e9064701498240417e32f2ce73b",
+  "file": "https://github.com/hoyombo/boutique-pos-releases/releases/download/build-4/boutique-4.apk",
+  "sha256": "f8ee03d74ebbaa7255f1fd5d6e8128bb0463d4aaf1b8cb70d28b732a470c51f9",
   "size": 87297204,
-  "notes": "Mise à jour automatique de l'application Android",
-  "publishedAt": "2026-12-21T09:06:11.186Z"
+  "notes": "Correction du bouton Retour (retour au tableau de bord)",
+  "publishedAt": "2026-12-21T11:36:58.392Z"
 }
