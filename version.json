@@ -1,0 +1,9 @@
+{
+  "build": 3,
+  "version": "0.3.1",
+  "file": "https://github.com/hoyombo/boutique-pos-releases/releases/download/build-3/boutique-3.apk",
+  "sha256": "3375e7959b4858c4168bf6fce04b32ceb3089e9064701498240417e32f2ce73b",
+  "size": 87297204,
+  "notes": "Mise à jour automatique de l'application Android",
+  "publishedAt": "2026-12-21T09:06:11.186Z"
+}
